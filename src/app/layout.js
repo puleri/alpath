@@ -2,6 +2,7 @@ import "@fontsource-variable/anaheim";
 import "./globals.css";
 import NavigationBar from "./components/NavigationBar";
 import Footer from "./components/Footer";
+import { defaultOgImage } from "@/lib/og-image";
 
 export const metadata = {
   title: {
@@ -10,7 +11,7 @@ export const metadata = {
   },
   description:
     "Alpath Engineering delivers digital solutions that work as hard as your business, blending strategy, design, and engineering for ambitious teams.",
-  metadataBase: new URL("https://alpath.engineering"),
+  metadataBase: new URL("https://www.alpathengineering.com"),
   openGraph: {
     title: "Alpath",
     description:
@@ -18,21 +19,14 @@ export const metadata = {
     url: "/",
     siteName: "Alpath Engineering",
     type: "website",
-    images: [
-      {
-        url: "/web-app-manifest-512x512.png",
-        width: 512,
-        height: 512,
-        alt: "Alpath Engineering brand mark",
-      },
-    ],
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Alpath",
     description:
       "Digital solutions working as hard as your business, partner with Alpath Engineering for strategy, design, and product engineering.",
-    images: ["/web-app-manifest-512x512.png"],
+    images: [defaultOgImage.url],
   },
 };
 

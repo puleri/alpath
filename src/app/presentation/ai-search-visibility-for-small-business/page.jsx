@@ -1,3 +1,4 @@
+import { defaultOgImage } from '@/lib/og-image';
 import SmallBusinessAiSearchPresentation from './SmallBusinessAiSearchPresentation';
 
 export const metadata = {
@@ -8,6 +9,7 @@ export const metadata = {
     canonical: '/presentation/ai-search-visibility-for-small-business',
   },
   openGraph: {
+    images: [defaultOgImage],
     title: 'AI Search Visibility for Small Business | Alpath',
     description:
       'How can your business be recognized, trusted, and cited by AI?',

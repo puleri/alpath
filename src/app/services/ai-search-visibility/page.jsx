@@ -1,3 +1,4 @@
+import { defaultOgImage } from '@/lib/og-image';
 import AiSearchDemo from './AiSearchDemo';
 import AiVisibilityRoiGraphic from './AiVisibilityRoiGraphic';
 import ServiceBreadcrumbs from '../../components/ServiceBreadcrumbs';
@@ -236,6 +237,7 @@ export const metadata = {
     canonical: '/services/ai-search-visibility',
   },
   openGraph: {
+    images: [defaultOgImage],
     title: 'AI Search Visibility, GEO, AEO & SEO | Alpath',
     description:
       'Make your expertise easier for search engines and AI answer systems to find, understand, trust, and cite.',

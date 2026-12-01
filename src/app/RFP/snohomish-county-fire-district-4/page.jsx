@@ -1,3 +1,4 @@
+import { defaultOgImage } from '@/lib/og-image';
 import { cookies } from 'next/headers';
 import ProposalScrollReset from '../../RFQ/whidbey-camano-islands/ProposalScrollReset';
 import { isProposalAccessCookieValid, PROPOSAL_ACCESS_COOKIE } from './access';
@@ -24,6 +25,7 @@ export const metadata = {
     noimageindex: true,
   },
   openGraph: {
+    images: [defaultOgImage],
     title: 'A connected digital system for Snohomish County Fire District #4',
     description:
       'Records management, public records, and website coordinated services—designed as one coherent digital ecosystem.',

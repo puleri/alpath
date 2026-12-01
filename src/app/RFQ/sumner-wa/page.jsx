@@ -1,3 +1,4 @@
+import { defaultOgImage } from '@/lib/og-image';
 import { cookies } from 'next/headers';
 import { isProposalAccessCookieValid, PROPOSAL_ACCESS_COOKIE } from './access';
 import ProposalPasswordGate from './ProposalPasswordGate';
@@ -33,6 +34,7 @@ export const metadata = {
     },
   },
   openGraph: {
+    images: [defaultOgImage],
     title: 'An accessible digital front door for the City of Sumner',
     description:
       'Alpath Engineering’s qualifications for accessible service design, CMS implementation, content migration, security, training, and post-launch support.',
